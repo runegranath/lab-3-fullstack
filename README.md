@@ -2,7 +2,7 @@
 
 Länk till publicerad applikation: [](<>)
 
-En responsiv Single-Page-Application (SPA) utvecklad med **Vue 3** och **Vue Router** för att hantera en discgolfsamling. Applikationen konsumerar ett externt REST-API byggt i Laravel (`[https://discgolf-api-lab2.onrender.com/api/discs](https://discgolf-api-lab2.onrender.com/api/discs)`) och stöder läsning (`GET`), skapande (`POST`) samt radering (`DELETE`) av discar.
+En responsiv Single-Page-Application (SPA) utvecklad med **Vue 3** och **Vue Router** för att hantera en discgolfsamling. Applikationen konsumerar ett externt REST-API byggt i Laravel (`[Discbag](https://discbag-vue.onrender.com)`) och stöder läsning (`GET`), skapande (`POST`) samt radering (`DELETE`) av discar.
 
 ## Funktioner och teknik
 
