@@ -1,38 +1,20 @@
-# .
+# DiscBag – Vue.js Single-Page-Application
 
-This template should help get you started developing with Vue 3 in Vite.
+Länk till publicerad applikation: [](<>)
 
-## Recommended IDE Setup
+En responsiv Single-Page-Application (SPA) utvecklad med **Vue 3** och **Vue Router** för att hantera en discgolfsamling. Applikationen konsumerar ett externt REST-API byggt i Laravel (`[https://discgolf-api-lab2.onrender.com/api/discs](https://discgolf-api-lab2.onrender.com/api/discs)`) och stöder läsning (`GET`), skapande (`POST`) samt radering (`DELETE`) av discar.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Funktioner och teknik
 
-## Recommended Browser Setup
+- **Vue 3 (Composition API & `<script setup>`):** Komponentbaserad arkitektur med tydlig ansvarsfördelning.
+- **Vue Router:** Klientbaserad navigering utan sidomladdning mellan startsidan (`/`), discsamlingen (`/discs`) och reflektioner kring Vue (`/info`).
+- **Komponentkommunikation:** Använder `props` för att skicka data nedåt till tabellkomponenten (`DiscTable.vue`), `emits` för att skicka händelser uppåt till föräldravyn (`DiscsView.vue`), samt reaktiv data (`ref`) och tvåvägsbindning (`v-model`) i formuläret (`DiscForm.vue`).
+- **Komponent-specifik CSS:** Samtliga vyer och komponenter använder `<style scoped>` kombinerat med globala CSS-variabler i `src/assets/main.css`.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Installation och körning lokalt
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+1. Klona repot och gå in i projektmappen:
+   ```bash
+   git clone https://github.com/runegranath/lab3-vue-discgolf.git
+   cd lab3-vue-discgolf
+   ```
