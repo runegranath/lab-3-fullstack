@@ -21,10 +21,12 @@ import { RouterLink } from 'vue-router'
       <h2>Om fritidsintresset discgolf</h2>
       <p>
         Discgolf (även kallat frisbeegolf) spelas på en bana med 9(kortvariant) eller 18 hål där
-        målet är att kasta en disc från utkastplatsen (tee) ner inuti en metallkorg(istället för
-        golfens hål i marken) på så få kast som möjligt. Sporten kombinerar atletisk förmåga, teknik
-        och strategi där valet av disc spelar stor roll för kastets längd och flyktbana. Till
-        skillnad från traditionell golf är discgolf en mer tillgänglig sport där inget medlemskap
+        målet är att kasta en disc från utkastplatsen (tee) ner inuti en metallkorg på så få kast
+        som möjligt. Sporten kombinerar atletisk förmåga, teknik och strategi där valet av disc
+        spelar stor roll för kastets längd och flyktbana.
+      </p>
+      <p>
+        Till skillnad från traditionell golf är discgolf en mer tillgängligt där inget medlemskap
         krävs och många banor är gratis att spela på. Många banor är också belägna i tätare skogar
         där hålen har formats ut och använder naturliga hinder. Underhåll krävs men inte i samma
         utsträckning som golfbanor där gräset kräver konstant kemisk besprutning.
