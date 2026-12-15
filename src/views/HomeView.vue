@@ -16,7 +16,7 @@ import { RouterLink } from 'vue-router'
       </div>
     </section>
 
-    <!-- Kort presentation av fritidsintresset -->
+    <!-- Presentation av discgolf -->
     <section class="intro-section">
       <h2>Om fritidsintresset discgolf</h2>
       <p>
