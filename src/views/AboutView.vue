@@ -20,10 +20,11 @@
 
         <article class="reflection-card">
           <h2>Vad har gått bra?</h2>
-          Att jobba med scoped css har känt naturligt när man kommer upp i en enklare strukur med
+          Att jobba med scoped css har känts naturligt när man kommer upp i en enklare strukur med
           flera komponenter som kan ha olika stilar. Mycket av syntax och funktioner som two-way
           binding kändes också det då saker som Angulars ngModel, routerLink och Vite såg likadana
-          ut.
+          ut. Så erfarenheten av Angular innan var en stor fördel och sättet som CSS hanterade scope
+          kändes mer intuitivt än Angulars ViewEncapsulation.
 
           <p></p>
         </article>
@@ -33,7 +34,7 @@
 
           <p>
             När man förstår flödet av props, emits och event handling känns ramverket mer
-            lätthanterligt
+            lätthanterligt.
           </p>
         </article>
 
@@ -42,7 +43,7 @@
 
           <p>
             Ett mer lättviktigt Frontend-ramverk som ändå var väldigt intuitivt och lätt att börja
-            arbeta med och hantera med backend.
+            arbeta med samt hantera tillsammans med backend.
           </p>
         </article>
       </div>
